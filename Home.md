@@ -1,5 +1,3 @@
-# fastapi-server
-
 # pyenv 설치 방법
 ```brew install pyenv```
 
